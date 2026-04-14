@@ -3,23 +3,21 @@
 	"id": "bringin",
 	"version": "${version}",
 	"name": "BringIn",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Allows items tagged with `bring_in` to be brought into the mine.",
 	"authors": [
-		"Me!"
+		"ToukenCraft"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"email": "touken.craft@gmail.com",
+		"sources": "https://github.com/toukencraft/BringInMOD",
+		"issues": "https://github.com/toukencraft/BringInMOD/issues"
 	},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/bringin/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
 			"com.github.toukencraft.bringin.BringIn"
-		],
-		"fabric-datagen": [
-			"com.github.toukencraft.bringin.BringInDataGenerator"
 		]
 	},
 	"mixins": [
@@ -27,7 +25,7 @@
 	],
 	"depends": {
 		"fabricloader": ">=0.19.1",
-		"minecraft": "~1.21.6",
+		"minecraft": "1.21.6-alpha.25.14.craftmine",
 		"java": ">=21",
 		"fabric-api": "*"
 	}
