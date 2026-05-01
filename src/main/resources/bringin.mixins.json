@@ -3,8 +3,11 @@
 	"package": "com.github.toukencraft.bringin.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"mixins": [
-		"ServerPlayerMixin",
-		"ServerLevelMixin"
+		"ExitEyeItemMixin",
+		"MineTravellingBlockMixin",
+		"ServerGamePacketListenerImplMixin",
+		"ServerLevelMixin",
+		"ServerPlayerMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
